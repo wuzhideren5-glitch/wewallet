@@ -1,0 +1,67 @@
+.DS_Store
+**/.DS_Store
+.hermes-customer-manager/config.yaml
+.hermes-customer-manager/.env
+.hermes-customer-manager/auth.json
+.hermes-customer-manager/.hermes_history
+.hermes-customer-manager/.skills_prompt_snapshot.json
+.hermes-customer-manager/skills/.usage.json
+.hermes-customer-manager/skills/.usage.json.lock
+.hermes-customer-manager/skills/.hub/
+.hermes-customer-manager/skills/.bundled_manifest
+.hermes-customer-manager/skills/.curator_state
+# Only keep project-specific skills, exclude system skills
+.hermes-customer-manager/skills/apple/
+.hermes-customer-manager/skills/autonomous-ai-agents/
+.hermes-customer-manager/skills/creative/
+.hermes-customer-manager/skills/data-science/
+.hermes-customer-manager/skills/devops/
+.hermes-customer-manager/skills/diagramming/
+.hermes-customer-manager/skills/dogfood/
+.hermes-customer-manager/skills/email/
+.hermes-customer-manager/skills/gaming/
+.hermes-customer-manager/skills/gifs/
+.hermes-customer-manager/skills/github/
+.hermes-customer-manager/skills/inference-sh/
+.hermes-customer-manager/skills/mcp/
+.hermes-customer-manager/skills/media/
+.hermes-customer-manager/skills/mlops/
+.hermes-customer-manager/skills/note-taking/
+.hermes-customer-manager/skills/productivity/
+.hermes-customer-manager/skills/red-teaming/
+.hermes-customer-manager/skills/research/
+.hermes-customer-manager/skills/smart-home/
+.hermes-customer-manager/skills/social-media/
+.hermes-customer-manager/skills/software-development/
+.hermes-customer-manager/skills/web-search/
+.hermes-customer-manager/skills/yuanbao/
+.hermes-customer-manager/skills/DESCRIPTION.md
+.hermes-customer-manager/*.db
+.hermes-customer-manager/*.db-*
+.hermes-customer-manager/*.pid
+.hermes-customer-manager/*.lock
+.hermes-customer-manager/logs/
+.hermes-customer-manager/cache/
+.hermes-customer-manager/sessions/
+.hermes-customer-manager/case-files/
+.hermes-customer-manager/codex-tasks/
+.hermes-customer-manager/pairing/
+.hermes-customer-manager/cron/
+*.swp
+ui/data/
+app_data/
+runtime/
+.env
+# Simulator output
+simulator/logs/
+simulator/memory/
+simulator/__pycache__/
+# Generated reports
+reports/
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+# Large assets (exceed GitHub limits)
+ui/static/assets/character-loop.webm
+ui/static/assets/customer-manager-plus.png
